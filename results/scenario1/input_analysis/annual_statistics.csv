@@ -1,0 +1,7 @@
+﻿metric,value,unit,numerator,denominator,calculation
+pv_capacity_factor,13.447191780821921,%,1177.9740000000002,8760,100 × numerator / denominator
+wind_capacity_factor,19.431906392694064,%,1702.235,8760,100 × numerator / denominator
+average_price,96.84982420091323,EUR/MWh,848404.46,8760,numerator / denominator
+price_std,73.67680074088463,EUR/MWh,47551653.67452927,8760,sqrt(numerator / denominator)
+zero_price_hours,7,hours,,,count(price == 0)
+negative_price_hours,139,hours,,,count(price < 0)

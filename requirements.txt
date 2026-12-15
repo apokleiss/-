@@ -1,0 +1,4 @@
+scipy>=1.11
+duckdb
+tzdata
+matplotlib>=3.7

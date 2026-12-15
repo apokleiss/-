@@ -1,0 +1,16 @@
+﻿indicator,value,unit,calculation
+available_res,812195.474444598,MWh,sum(PV + wind)
+grid_export,771621.788,MWh,sum(grid export)
+curtailment,40573.686444597995,MWh,sum(curtailment)
+curtailment_share,4.995556823601291,%,100 × curtailment / available RES
+grid_charging,0.0,MWh,sum(grid import)
+onsite_charging,0.0,MWh,sum(charge − grid import)
+battery_charge,0.0,MWh,sum(AC charge)
+battery_discharge,0.0,MWh,sum(AC discharge)
+battery_equivalent_full_cycles,0.0,cycles,AC discharge / (discharge efficiency × nominal BESS energy)
+average_baseload_price,96.84982420091323,EUR/MWh,mean(hourly day-ahead price)
+curtailment_negative_prices,31706.432888900003,MWh,sum(curtailment where price < 0)
+curtailment_positive_prices_poi_at_limit,8840.243000142,MWh,sum(curtailment where price > 0 and export is at the POI limit)
+reference_curtailment_same_res_no_bess,40573.68644459798,MWh,sum(available RES − reference export)
+curtailment_reduction_same_res,-1.4551915228366852e-11,MWh,reference curtailment − full hybrid curtailment
+pv_clipping,46942.380555402,MWh,sum(PV power before inverter limit − available PV AC power)

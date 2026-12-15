@@ -1,0 +1,4 @@
+﻿series,pv_capacity_factor,wind_capacity_factor,price_eur_per_mwh
+pv_capacity_factor,1.0,-0.15364430076184774,-0.14773688169252383
+wind_capacity_factor,-0.15364430076184774,0.9999999999999999,-0.22596024143520405
+price_eur_per_mwh,-0.14773688169252383,-0.22596024143520402,1.0

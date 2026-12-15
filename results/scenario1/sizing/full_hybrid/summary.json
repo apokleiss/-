@@ -1,0 +1,33 @@
+{
+  "hours": 8760,
+  "plant": {
+    "pv_mw": 700,
+    "wind_mw": 3,
+    "battery_mw": 10,
+    "battery_mwh": 10,
+    "inverter_mw": 10,
+    "grid_mw": 390.0,
+    "charge_efficiency": 0.95,
+    "discharge_efficiency": 0.95,
+    "soc_min_fraction": 0.1,
+    "soc_max_fraction": 0.9,
+    "initial_soc_fraction": 0.5,
+    "degradation_eur_per_mwh": 5.0,
+    "allow_grid_charging": true
+  },
+  "solver_status": 0,
+  "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "mip_gap": 6.899321307770593e-16,
+  "sales_eur": 65009269.17540299,
+  "purchase_cost_eur": 191219.28292210525,
+  "battery_degradation_cost_eur": 24019.309800000003,
+  "operating_margin_eur": 64794030.58268089,
+  "available_res_mwh": 829688.505,
+  "export_mwh": 757827.995591579,
+  "grid_charging_mwh": 2810.90647368421,
+  "curtailment_mwh": 74152.43910526315,
+  "curtailment_pct_of_available_res": 8.937382964617926,
+  "battery_charge_mwh": 5322.8387368421045,
+  "battery_discharge_mwh": 4803.86196,
+  "battery_equivalent_full_cycles": 505.6696800000001
+}

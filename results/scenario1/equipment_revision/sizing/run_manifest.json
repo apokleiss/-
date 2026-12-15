@@ -1,0 +1,37 @@
+{
+  "input_sha256": "f1731235ceb6b36a1afe093460ee53807bf1e66a28f6fb4de0d479825750c475",
+  "dispatch": {
+    "pv_mw": 220.0,
+    "wind_mw": 240.0,
+    "battery_mw": 100.0,
+    "battery_mwh": 400.0,
+    "inverter_mw": 100.0,
+    "grid_mw": 390.0,
+    "charge_efficiency": 0.95,
+    "discharge_efficiency": 0.95,
+    "soc_min_fraction": 0.1,
+    "soc_max_fraction": 0.9,
+    "initial_soc_fraction": 0.5,
+    "degradation_eur_per_mwh": 24.923082315671017,
+    "allow_grid_charging": true,
+    "pv_inverter_mw": null
+  },
+  "economics": {
+    "lifetime_years": 25,
+    "real_discount_rate": 0.06,
+    "price_index_2021": 103.1,
+    "price_index_2024": 119.3,
+    "pv_capex_eur_per_mw": 762686.567164179,
+    "wind_capex_eur_per_mw": 1600000,
+    "battery_energy_capex_eur_per_mwh": 325000,
+    "battery_power_capex_eur_per_mw": 100000,
+    "inverter_capex_eur_per_mw": 50000,
+    "pv_om_eur_per_mw_year": 13300,
+    "wind_om_eur_per_mw_year": 44000,
+    "battery_fixed_om_fraction": 0.01,
+    "battery_replacement_year": 15,
+    "battery_replacement_fraction": 0,
+    "pv_inverter_capex_eur_per_mw": 50000
+  },
+  "equipment_grid": true
+}

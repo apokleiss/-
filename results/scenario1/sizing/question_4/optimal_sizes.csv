@@ -1,0 +1,8 @@
+﻿metric,description,value,unit
+pv_power,Ισχύς Φ/Β,700,MW
+wind_power,Ισχύς αιολικών,3,MW
+battery_power,Ισχύς μπαταρίας,10,MW
+battery_energy,Ονομαστική ενέργεια μπαταρίας,10,MWh
+battery_inverter,Ισχύς αντιστροφέα BESS,10,MW
+grid_connection,Όριο σύνδεσης,390.0,MW
+res_to_grid_ratio,Λόγος ισχύος ΑΠΕ προς όριο σύνδεσης,1.8025641025641026,×

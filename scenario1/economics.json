@@ -1,0 +1,16 @@
+{
+  "lifetime_years": 25,
+  "real_discount_rate": 0.06,
+  "price_index_2021": 103.1,
+  "price_index_2024": 119.3,
+  "pv_capex_eur_per_mw": 800000,
+  "wind_capex_eur_per_mw": 1600000,
+  "battery_energy_capex_eur_per_mwh": 350000,
+  "battery_power_capex_eur_per_mw": 100000,
+  "inverter_capex_eur_per_mw": 100000,
+  "pv_om_eur_per_mw_year": 13300,
+  "wind_om_eur_per_mw_year": 44000,
+  "battery_fixed_om_fraction": 0.01,
+  "battery_replacement_year": 15,
+  "battery_replacement_fraction": 0.30
+}
